@@ -1,7 +1,7 @@
 {
   "name": "@clawbureau/deep-think-prompt",
   "version": "1.0.0",
-  "description": "Pi extension: Build focused prompts for deep-research models (Gemini Deep Think, o3, Claude extended thinking). Scans codebases, gathers key files, applies prompting best practices learned from 19 rounds of Gemini 3 Pro Deep Think.",
+  "description": "Pi extension: Build focused prompts for deep-research models (Gemini Deep Think, GPT-5.2 Pro Extended/Deep Research, Claude extended thinking). Scans codebases, gathers key files, applies prompting best practices learned from 19 rounds of Gemini 3 Pro Deep Think.",
   "keywords": ["pi-package", "deep-think", "gemini", "prompting", "code-review"],
   "license": "MIT",
   "repository": {

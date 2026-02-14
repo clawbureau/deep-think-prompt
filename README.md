@@ -1,6 +1,6 @@
 # Deep Think Prompt Builder for Pi
 
-A [Pi](https://github.com/mariozechner/pi) extension that scans your codebase and builds focused prompts for deep-research models — Gemini 3 Pro Deep Think, o3, Claude with extended thinking.
+A [Pi](https://github.com/mariozechner/pi) extension that scans your codebase and builds focused prompts for deep-research models — Gemini 3 Pro Deep Think, GPT-5.2 Pro Extended/Deep Research, Claude with extended thinking.
 
 Built from lessons learned across **19 consecutive rounds** of Gemini Deep Think on a real systems project ([clawsig](https://github.com/clawbureau/clawbureau)).
 
@@ -89,7 +89,7 @@ The generated `.md` file contains:
 5. **Full File Contents** — complete source in XML-tagged sections with syntax-highlighted fences
 6. **Closing Instructions** — anti-hedging rules optimized from 19 rounds of testing
 
-Paste the output into [Gemini](https://gemini.google.com) (with Deep Think), [ChatGPT](https://chatgpt.com) (with o3), or any reasoning model.
+Paste the output into [Gemini](https://gemini.google.com) (with Deep Think), [ChatGPT](https://chatgpt.com) (with GPT-5.2 Pro Extended or Deep Research), or any reasoning model.
 
 ---
 

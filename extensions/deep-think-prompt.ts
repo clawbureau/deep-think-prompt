@@ -4,7 +4,7 @@
  * Scans a codebase, gathers key files (PRDs, schemas, specs, configs,
  * memory, progress logs), and assembles them into a single .md file
  * designed as a comprehensive prompt for deep-research models
- * (Gemini Deep Think, o3, Claude with extended thinking, etc.).
+ * (Gemini Deep Think, GPT-5.2 Pro Extended/Deep Research, Claude with extended thinking, etc.).
  *
  * Usage:
  *   /deep-think-prompt                         — interactive wizard
@@ -775,7 +775,7 @@ export default function deepThinkPromptExtension(pi: ExtensionAPI) {
     label: "Deep Think Prompt",
     description:
       "Scan a codebase and build a comprehensive .md prompt file for deep-research models " +
-      "(Gemini Deep Think, o3, Claude extended thinking). Gathers PRDs, schemas, specs, " +
+      "(Gemini Deep Think, GPT-5.2 Pro Extended/Deep Research, Claude extended thinking). Gathers PRDs, schemas, specs, " +
       "configs, progress logs, memory files, key source files, tests, migrations, CI/CD, " +
       "and scripts into a single XML-tagged markdown document. " +
       "Available categories: prds, prd_trackers, progress, specs, schemas, roadmaps, " +
